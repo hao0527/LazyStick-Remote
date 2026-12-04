@@ -6,7 +6,9 @@
 GitHub Release 中，由 `LazyStick_v2/scripts/publish-firmware.ps1` 核验加密包头、大小和
 SHA-256 后同步；不要手工替换同名固件。
 
-当前正式固件为 [0.5.3 全功能版](https://lazystick.icu/firmware/LazyStick-0.5.3.ota.bin)，在设备的固件升级页粘贴下载地址即可。
+当前正式固件为 [0.5.4 全功能版](https://lazystick.icu/firmware/LazyStick-0.5.4.ota.bin)，在设备的固件升级页粘贴下载地址即可。
+
+0.5.4 支持从「宏 1～6」触发手机 MacroDroid。在设备的局域网设置页填写 Webhook 设备标识，并在宏中加入 `WEBHOOK(deskReady)`，触发名与手机端保持一致。保存后即可从远程页点击对应宏按钮。
 
 从 0.5.0 起仅发布同时包含树新风和华为台灯的全功能固件，源代码仍提供 menuconfig 编译开关。历史标准版和树新风版继续保留。
 
